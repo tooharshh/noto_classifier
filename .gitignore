@@ -1,0 +1,8 @@
+models/*.joblib
+src/__pycache__/
+# Large files
+models/*.joblib
+data/raw/*.csv
+*.pyc
+__pycache__/
+.DS_Store
